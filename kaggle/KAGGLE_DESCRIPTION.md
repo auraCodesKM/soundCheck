@@ -37,7 +37,7 @@ what didn't work, not just what did.
 
 | Column | Description |
 |---|---|
-| `clip_id` | filename stem, joins to `clips/<clip_id>.wav` |
+| `clip_id` | filename stem, joins to `clips/{clip_id}.wav` |
 | `language` | `en-IN` or `hi-IN` |
 | `text` | human-corrected transcript |
 | `asr_transcript` | raw Sarvam ASR output (for WER benchmarking) |
