@@ -9,6 +9,19 @@
 
 **Indian English and Hindi speech dataset curation pipeline.**
 
+[![code: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
+![audio: CC BY 4.0](https://img.shields.io/badge/audio-CC%20BY%204.0-lightgrey)
+[![CI](https://github.com/auraCodesKM/soundCheck/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
+[![Hugging Face: dataset](https://img.shields.io/badge/Hugging%20Face-dataset-FFD21E?logo=huggingface&logoColor=white)](https://huggingface.co/datasets/auraCodes/indian-english-hindi-tts-60min)
+[![Kaggle: dataset](https://img.shields.io/badge/Kaggle-dataset-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/kavinthakurkm/indian-english-hindi-tts-dataset)
+
+![Python: 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![PyTorch: Silero VAD](https://img.shields.io/badge/PyTorch-Silero%20VAD-EE4C2C?logo=pytorch&logoColor=white)
+![Sarvam: STT · LLM](https://img.shields.io/badge/Sarvam-STT%20%C2%B7%20LLM-1F2937)
+![librosa: audio QC](https://img.shields.io/badge/librosa-audio%20QC-4B8BBE)
+![pandas: manifest](https://img.shields.io/badge/pandas-manifest-150458?logo=pandas&logoColor=white)
+![pytest: unit tests](https://img.shields.io/badge/pytest-unit%20tests-0A9EDC?logo=pytest&logoColor=white)
+
 A reproducible pipeline that turns licence-verified YouTube audio into a text-to-speech dataset. It gates audio on acoustic quality before any paid API call, transcribes what survives, and puts every clip through human review. Its first output is a 555-clip, 73.2-minute Indian English and Hindi corpus.
 
 [Dataset on Hugging Face](https://huggingface.co/datasets/auraCodes/indian-english-hindi-tts-60min) · [Kaggle + EDA notebook](https://www.kaggle.com/datasets/kavinthakurkm/indian-english-hindi-tts-dataset) · [Report](reports/report.pdf) · [Dataset card](dataset_card.md) · [Design rationale](PLAN.md)
@@ -40,15 +53,9 @@ The 82 clips rejected at acoustic QC cost no API credits. Every API response is 
 
 ## Pipeline
 
-```
-sources.yaml → s01 fetch → s02 segment → s03 acoustic QC → s04 transcribe →
-(licence gate)  (yt-dlp)    (silero-VAD)   (SNR/clip/loud)   (Sarvam STT, cached)
+![Soundcheck pipeline: sources, fetch, segment and acoustic QC (640 to 558 clips, no paid calls); transcribe, verify, human review (558 to 555); normalize, emotion, build, publish.](docs/pipeline.svg)
 
- s05 verify → s06 review → s07 normalize → s08 emotion → s09 build → HF Hub
- (lang +      (human:        (24 kHz mono,   (LLM tag      (manifest +
-  transcript)  listen + fix)  loudnorm,       from text)    push_to_hub)
-                              edge-trim)
-```
+Dashed boxes call Sarvam's APIs. Every response is cached on disk, so a rerun spends no credits.
 
 Each stage is an independent, resumable module under [`src/`](src). Thresholds live in [`config/pipeline.yaml`](config/pipeline.yaml), sources and their licences in [`config/sources.yaml`](config/sources.yaml), and human decisions in [`review/review_log.csv`](review/review_log.csv).
 

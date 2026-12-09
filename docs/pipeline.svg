@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 436" width="920" height="436" role="img" aria-label="Soundcheck pipeline">
+<style>
+.box{fill:#ffffff;stroke:#d0d7de}.acc{stroke:#c2410c;stroke-width:1.5}.dash{stroke-dasharray:4 3}
+.t{fill:#1f2328;font:600 13px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.s{fill:#59636e;font:11px ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.l{fill:#59636e;font:11.5px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.lane{fill:#8c959f;font:600 10.5px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.06em}
+.lane,.l{paint-order:stroke;stroke:#ffffff;stroke-width:5px;stroke-linejoin:round}.rule{stroke:#e5e7eb}.w{fill:none;stroke:#8c959f;stroke-width:1.25}.ah{fill:#8c959f}
+.wa{stroke:#c2410c}.aha{fill:#c2410c}
+@media (prefers-color-scheme:dark){.box{fill:#161b22;stroke:#3d444d}.acc{stroke:#fb923c}
+.t{fill:#e6edf3}.s,.l{fill:#9198a1}.lane{fill:#6e7681}.lane,.l{stroke:#0d1117}.rule{stroke:#262c36}.w{stroke:#6e7681}
+.ah{fill:#6e7681}.wa{stroke:#fb923c}.aha{fill:#fb923c}}
+</style>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="ah" d="M0 0L8 4L0 8z"/></marker><marker id="aa" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="aha" d="M0 0L8 4L0 8z"/></marker></defs>
+<text class="lane" x="40" y="30">ACQUIRE AND FILTER · NO API CREDITS SPENT · DASHED = MODEL CALL</text>
+<line class="rule" x1="24" y1="150" x2="896" y2="150"/>
+<text class="lane" x="40" y="180">TRANSCRIBE AND REVIEW · PAID CALLS CACHED, EVERY CLIP HEARD</text>
+<line class="rule" x1="24" y1="300" x2="896" y2="300"/>
+<text class="lane" x="40" y="330">BUILD AND PUBLISH</text>
+<polyline class="w" points="216,81 260,81" marker-end="url(#a)"/>
+<polyline class="w" points="436,81 480,81" marker-end="url(#a)"/>
+<polyline class="w" points="656,81 700,81" marker-end="url(#a)"/>
+<text class="l" x="678" y="74" text-anchor="middle">640</text>
+<polyline class="w wa" points="788,110 788,128 22,128 22,231 40,231" marker-end="url(#aa)"/>
+<text class="l" x="458" y="121" text-anchor="middle">558 pass, before any paid call</text>
+<polyline class="w" points="216,231 260,231" marker-end="url(#a)"/>
+<polyline class="w" points="436,231 480,231" marker-end="url(#a)"/>
+<text class="l" x="458" y="224" text-anchor="middle">558</text>
+<polyline class="w wa" points="568,260 568,278 22,278 22,381 40,381" marker-end="url(#aa)"/>
+<text class="l" x="348" y="271" text-anchor="middle">555 accepted</text>
+<polyline class="w" points="216,381 260,381" marker-end="url(#a)"/>
+<polyline class="w" points="436,381 480,381" marker-end="url(#a)"/>
+<polyline class="w" points="656,381 700,381" marker-end="url(#a)"/>
+<rect class="box " x="40" y="52" width="176" height="58" rx="6"/>
+<text class="t" x="54" y="76">Sources</text>
+<text class="s" x="54" y="95">config/sources.yaml</text>
+<rect class="box acc" x="260" y="52" width="176" height="58" rx="6"/>
+<text class="t" x="274" y="76">s01 fetch</text>
+<text class="s" x="274" y="95">CC BY flag or drop</text>
+<rect class="box " x="480" y="52" width="176" height="58" rx="6"/>
+<text class="t" x="494" y="76">s02 segment</text>
+<text class="s" x="494" y="95">silero VAD</text>
+<rect class="box acc" x="700" y="52" width="176" height="58" rx="6"/>
+<text class="t" x="714" y="76">s03 acoustic QC</text>
+<text class="s" x="714" y="95">SNR · clip · loudness</text>
+<rect class="box dash" x="40" y="202" width="176" height="58" rx="6"/>
+<text class="t" x="54" y="226">s04 transcribe</text>
+<text class="s" x="54" y="245">Sarvam STT · cached</text>
+<rect class="box " x="260" y="202" width="176" height="58" rx="6"/>
+<text class="t" x="274" y="226">s05 verify</text>
+<text class="s" x="274" y="245">language · confidence</text>
+<rect class="box acc" x="480" y="202" width="176" height="58" rx="6"/>
+<text class="t" x="494" y="226">s06 human review</text>
+<text class="s" x="494" y="245">listen · fix · log</text>
+<rect class="box " x="40" y="352" width="176" height="58" rx="6"/>
+<text class="t" x="54" y="376">s07 normalize</text>
+<text class="s" x="54" y="395">24 kHz · −23 LUFS</text>
+<rect class="box dash" x="260" y="352" width="176" height="58" rx="6"/>
+<text class="t" x="274" y="376">s08 emotion</text>
+<text class="s" x="274" y="395">Sarvam LLM · text</text>
+<rect class="box " x="480" y="352" width="176" height="58" rx="6"/>
+<text class="t" x="494" y="376">s09 build</text>
+<text class="s" x="494" y="395">manifest + checksums</text>
+<rect class="box " x="700" y="352" width="176" height="58" rx="6"/>
+<text class="t" x="714" y="376">Publish</text>
+<text class="s" x="714" y="395">Hugging Face · Kaggle</text>
+</svg>
