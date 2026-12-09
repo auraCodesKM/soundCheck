@@ -26,7 +26,7 @@ resulting WER against the corrected text is 0.05% (en-IN) and 0.0% (hi-IN), show
 both very clean source audio and very accurate ASR. Built for the Sarvam AI ML &
 Speech Data Pipeline assignment using a quality-first methodology.
 
-- **Pipeline and report:** built with Soundcheck, https://github.com/auraCodesKM/sarvam-tts-dataset
+- **Pipeline and report:** built with Soundcheck, https://github.com/auraCodesKM/soundCheck
 - **Licence:** CC-BY-4.0. Sources carry YouTube's Creative Commons Attribution flag,
   verified per clip, and are single-speaker:
   - Indian English - NPTEL *Psychrometry* lectures (`nptelhrd`), one instructor.
@@ -81,6 +81,6 @@ suitability before selection (`src/audition.py`).
   author = {Thakur, Kavin},
   year   = {2026},
   note   = {Sources: NPTEL + Bhoopendra Pandey (CC-BY).
-            Pipeline: github.com/auraCodesKM/sarvam-tts-dataset}
+            Pipeline: github.com/auraCodesKM/soundCheck}
 }
 ```
