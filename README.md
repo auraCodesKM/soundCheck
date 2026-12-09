@@ -53,9 +53,8 @@ The 82 clips rejected at acoustic QC cost no API credits. Every API response is 
 
 ## Pipeline
 
-![Soundcheck pipeline: sources, fetch, segment and acoustic QC (640 to 558 clips, no paid calls); transcribe, verify, human review (558 to 555); normalize, emotion, build, publish.](docs/pipeline.svg)
+![Soundcheck: free stages (fetch, segment, acoustic QC), paid and cached stages (transcribe, language check), human review, then normalize, emotion tag, build and publish. 640 clips in, 558 pass QC, 555 accepted.](docs/pipeline.svg)
 
-Dashed boxes call Sarvam's APIs. Every response is cached on disk, so a rerun spends no credits.
 
 Each stage is an independent, resumable module under [`src/`](src). Thresholds live in [`config/pipeline.yaml`](config/pipeline.yaml), sources and their licences in [`config/sources.yaml`](config/sources.yaml), and human decisions in [`review/review_log.csv`](review/review_log.csv).
 
