@@ -72,7 +72,7 @@ The complete curation pipeline (source auditioning, acoustic QC, ASR,
 human review, normalization) is open-source, along with a full PDF report
 documenting every quality-control decision and iteration:
 
-**GitHub:** https://github.com/auraCodesKM/sarvam-tts-dataset
+**Pipeline (Soundcheck):** https://github.com/auraCodesKM/sarvam-tts-dataset
 
 **Hugging Face (`datasets` library):**
 ```python

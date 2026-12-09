@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="128" height="128" role="img" aria-label="Soundcheck">
+  <title>Soundcheck</title>
+  <path d="M4.5 13V19M9 8V24M13.5 11V21" stroke="#1f2328" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M17.5 17 21.5 21 28.5 11" fill="none" stroke="#c2410c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
